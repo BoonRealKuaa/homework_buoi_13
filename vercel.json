@@ -1,0 +1,14 @@
+{
+  "outputDirectory": "src",
+  "rewrites": [
+    { "source": "/", "destination": "/html/index.html" },
+    { "source": "/bai1", "destination": "/html/bai1.html" },
+    { "source": "/bai1.html", "destination": "/html/bai1.html" },
+    { "source": "/bai2", "destination": "/html/bai2.html" },
+    { "source": "/bai2.html", "destination": "/html/bai2.html" },
+    { "source": "/bai3", "destination": "/html/bai3.html" },
+    { "source": "/bai3.html", "destination": "/html/bai3.html" },
+    { "source": "/bai4", "destination": "/html/bai4.html" },
+    { "source": "/bai4.html", "destination": "/html/bai4.html" }
+  ]
+}
