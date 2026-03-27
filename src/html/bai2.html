@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 2 - Tiền Điện</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-brand">
+        <span class="brand-icon">⚡</span>
+        Bài Tập JS
+    </div>
+    <ul class="nav-links">
+        <li><a href="bai1.html">🏫 Tuyển Sinh</a></li>
+        <li><a href="bai2.html" class="active">🔋 Tiền Điện</a></li>
+        <li><a href="bai3.html">💰 Thuế TNCN</a></li>
+        <li><a href="bai4.html">🕸️ Tiền Cáp</a></li>
+    </ul>
+</nav>
+
+<main class="container">
+    <div class="card">
+        <div class="card-header">
+            <h2>🔋 Tính Tiền Điện</h2>
+            <span class="badge">Bài 2</span>
+        </div>
+        <div class="info-box">
+            <b>Bảng giá:</b> 0-50kW: 500đ | 50-100kW: 650đ | 100-200kW: 850đ | 200-350kW: 1100đ | 350kW+: 1300đ
+        </div>
+        <form class="form-grid" onsubmit="return false">
+            <div class="form-group">
+                <label>Tên khách hàng</label>
+                <input type="text" id="inputName" class="form-input" placeholder="Nhập tên...">
+            </div>
+            <div class="form-group">
+                <label>Số kW tiêu thụ</label>
+                <input type="text" id="inputKW" class="form-input" inputmode="numeric" placeholder="VD: 1.500">
+            </div>
+            <div class="form-group full-width">
+                <button class="btn btn-primary" type="button" onclick="calcElecBill()">
+                    Tính Tiền Điện
+                </button>
+            </div>
+            <div class="result-box full-width hidden" id="result2"></div>
+        </form>
+    </div>
+</main>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

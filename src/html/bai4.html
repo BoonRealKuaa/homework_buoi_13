@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 4 - Tiền Cáp</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-brand">
+        <span class="brand-icon">⚡</span>
+        Bài Tập JS
+    </div>
+    <ul class="nav-links">
+        <li><a href="bai1.html">🏫 Tuyển Sinh</a></li>
+        <li><a href="bai2.html">🔋 Tiền Điện</a></li>
+        <li><a href="bai3.html">💰 Thuế TNCN</a></li>
+        <li><a href="bai4.html" class="active">🕸️ Tiền Cáp</a></li>
+    </ul>
+</nav>
+
+<main class="container">
+    <div class="card">
+        <div class="card-header">
+            <h2>🕸️ Tính Phí Đăng Ký Cáp</h2>
+            <span class="badge">Bài 4</span>
+        </div>
+        <div class="info-box">
+            <b>Nhà dân:</b> Phí xử lý hóa đơn 4.5$ | Phí dịch vụ cơ bản 20.5$ | Kênh cao cấp 7.5$/kênh<br>
+            <b>Doanh nghiệp:</b> Phí xử lý hóa đơn 15$ | Phí dịch vụ cơ bản 75$ (10 kết nối đầu) + 5$/kết nối thêm | Kênh cao cấp 50$/kênh
+        </div>
+        <form class="form-grid" onsubmit="return false">
+            <div class="form-group">
+                <label>Loại khách hàng</label>
+                <select id="selCustomer" class="form-input" title="Chon loai khach hang" onchange="toggleConnectInput()">
+                    <option value="">-- Chọn loại khách hàng --</option>
+                    <option value="user">Nhà dân</option>
+                    <option value="company">Doanh nghiệp</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Mã khách hàng</label>
+                <input type="text" id="inputID" class="form-input" placeholder="Nhập mã KH...">
+            </div>
+            <div class="form-group">
+                <label>Số kênh cao cấp</label>
+                <input type="number" id="inputChanel" class="form-input" placeholder="Số kênh..." min="0">
+            </div>
+            <div class="form-group hidden" id="connectGroup">
+                <label>Số kết nối</label>
+                <input type="number" id="inputConnect" class="form-input" placeholder="Số kết nối..." min="0">
+            </div>
+            <div class="form-group full-width">
+                <button class="btn btn-primary" type="button" onclick="tinhTienCap()">
+                    Tính Phí Cáp
+                </button>
+            </div>
+            <div class="result-box full-width hidden" id="result4"></div>
+        </form>
+    </div>
+</main>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

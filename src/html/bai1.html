@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 1 - Tuyển Sinh</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-brand">
+        <span class="brand-icon">⚡</span>
+        Bài Tập JS
+    </div>
+    <ul class="nav-links">
+        <li><a href="bai1.html" class="active">🏫 Tuyển Sinh</a></li>
+        <li><a href="bai2.html">🔋 Tiền Điện</a></li>
+        <li><a href="bai3.html">💰 Thuế TNCN</a></li>
+        <li><a href="bai4.html">🕸️ Tiền Cáp</a></li>
+    </ul>
+</nav>
+
+<main class="container">
+    <div class="card">
+        <div class="card-header">
+            <h2>🏫 Quản Lý Tuyển Sinh</h2>
+            <span class="badge">Bài 1</span>
+        </div>
+        <div class="info-box">
+            <b>Thông tin:</b> Điểm mỗi môn tối đa 10. Tổng 3 môn + điểm ưu tiên phải đạt ngưỡng. Nếu bất kỳ môn nào đạt 0 thì tự động trượt.
+        </div>
+        <form class="form-grid" onsubmit="return false">
+            <div class="form-group">
+                <label>Ngưỡng điểm xét tuyển</label>
+                <input type="number" id="inputScore1" class="form-input" placeholder="Nhập ngưỡng điểm..." min="0" max="90">
+            </div>
+            <div class="form-group">
+                <label>Khu vực</label>
+                <select id="selLocation" class="form-input" title="Chon khu vuc">
+                    <option value="0">-- Chọn khu vực --</option>
+                    <option value="2">Khu vực A (+2.0)</option>
+                    <option value="1">Khu vực B (+1.0)</option>
+                    <option value="0.5">Khu vực C (+0.5)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Đối tượng ưu tiên</label>
+                <select id="selUser" class="form-input" title="Chon doi tuong uu tien">
+                    <option value="0">-- Chọn đối tượng --</option>
+                    <option value="2.5">Đối tượng 1 (+2.5)</option>
+                    <option value="1.5">Đối tượng 2 (+1.5)</option>
+                    <option value="1">Đối tượng 3 (+1.0)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Điểm môn 1</label>
+                <input type="number" id="inputScore2" class="form-input" placeholder="0 - 10" min="0" max="10">
+            </div>
+            <div class="form-group">
+                <label>Điểm môn 2</label>
+                <input type="number" id="inputScore3" class="form-input" placeholder="0 - 10" min="0" max="10">
+            </div>
+            <div class="form-group">
+                <label>Điểm môn 3</label>
+                <input type="number" id="inputScore4" class="form-input" placeholder="0 - 10" min="0" max="10">
+            </div>
+            <div class="form-group full-width">
+                <button class="btn btn-primary" type="button" onclick="manageAdmission()">
+                    Tính Kết Quả
+                </button>
+            </div>
+            <div class="result-box full-width hidden" id="result1"></div>
+        </form>
+    </div>
+</main>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

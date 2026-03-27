@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 3 - Thuế TNCN</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-brand">
+        <span class="brand-icon">⚡</span>
+        Bài Tập JS
+    </div>
+    <ul class="nav-links">
+        <li><a href="bai1.html">🏫 Tuyển Sinh</a></li>
+        <li><a href="bai2.html">🔋 Tiền Điện</a></li>
+        <li><a href="bai3.html" class="active">💰 Thuế TNCN</a></li>
+        <li><a href="bai4.html">🕸️ Tiền Cáp</a></li>
+    </ul>
+</nav>
+
+<main class="container">
+    <div class="card">
+        <div class="card-header">
+            <h2>💰 Tính Thuế Thu Nhập Cá Nhân</h2>
+            <span class="badge">Bài 3</span>
+        </div>
+        <div class="info-box">
+            <b>Công thức:</b> Thu nhập chịu thuế = Thu nhập năm - 4tr - Số người phụ thuộc × 1.6tr
+        </div>
+        <form class="form-grid" onsubmit="return false">
+            <div class="form-group">
+                <label>Tên</label>
+                <input type="text" id="inputName2" class="form-input" placeholder="Nhập tên...">
+            </div>
+            <div class="form-group">
+                <label>Thu nhập năm (VNĐ)</label>
+                <input type="text" id="inputSalary" class="form-input" inputmode="numeric" placeholder="VD: 120,000,000">
+            </div>
+            <div class="form-group">
+                <label>Số người phụ thuộc</label>
+                <input type="number" id="inputUser" class="form-input" placeholder="Nhập số người phụ thuộc..." min="0">
+            </div>
+            <div class="form-group full-width">
+                <button class="btn btn-primary" type="button" onclick="calcTax()">
+                    Tính Thuế
+                </button>
+            </div>
+            <div class="result-box full-width hidden" id="result3"></div>
+        </form>
+    </div>
+</main>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
